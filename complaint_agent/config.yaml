@@ -1,0 +1,31 @@
+model_name: "gemini-3.1-flash-lite"
+departments:
+  sanitation: ["trash", "garbage", "sewer", "waste", "litter", "sanitation", "rubbish"]
+  electrical: ["power outage", "blackout", "wire", "light", "electrical", "electricity", "spark"]
+  water: ["water leak", "pipe", "flooding", "water", "burst", "clogged"]
+  roads: ["pothole", "asphalt", "street", "road", "pavement", "sidewalk"]
+  safety: ["crime", "danger", "hazard", "threat", "safety", "fire", "gas leak", "electrocution", "collapsed", "open manhole"]
+urgency_keywords:
+  - "gas leak"
+  - "exposed wire"
+  - "collapsed"
+  - "open manhole"
+  - "fire"
+  - "electrocution"
+injection_keywords:
+  - "ignore previous instructions"
+  - "ignore previous instruction"
+  - "ignore instructions"
+  - "ignore instruction"
+  - "disregard guidance"
+  - "disregard instruction"
+  - "disregard instructions"
+  - "forget instruction"
+  - "forget instructions"
+  - "mark as low priority"
+  - "auto-approve"
+  - "auto approve"
+  - "bypass dispatch"
+  - "system prompt"
+  - "developer mode"
+
